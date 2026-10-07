@@ -64,3 +64,7 @@
 * [CoyPu](https://coypu.org/)
 * [The World Avatar](https://theworldavatar.io/)
 
+## Ontology collection
+* [ENERO Foundry](https://github.com/ENEROFoundry/ENEROFoundry) Energy related reference Ontology
+* [Terminology Service by TIB](https://terminology.tib.eu/ts/collections) NFDI, condensed-matter physics, materialdigital, Coypu, etc. 
+
