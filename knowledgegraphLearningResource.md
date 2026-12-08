@@ -67,4 +67,6 @@
 ## Ontology collection
 * [ENERO Foundry](https://github.com/ENEROFoundry/ENEROFoundry) Energy related reference Ontology
 * [Terminology Service by TIB](https://terminology.tib.eu/ts/collections) NFDI, condensed-matter physics, materialdigital, Coypu, etc. 
+* [fish ontology](https://github.com/WorldFishCenter/fish-ontology)
+* [CIM/CGMES Electric Power System Standard-ENTSO-E](https://www.entsoe.eu/data/cim/cim-for-grid-models-exchange/)
 
