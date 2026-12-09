@@ -69,4 +69,4 @@
 * [Terminology Service by TIB](https://terminology.tib.eu/ts/collections) NFDI, condensed-matter physics, materialdigital, Coypu, etc. 
 * [fish ontology](https://github.com/WorldFishCenter/fish-ontology)
 * [CIM/CGMES Electric Power System Standard-ENTSO-E](https://www.entsoe.eu/data/cim/cim-for-grid-models-exchange/)
-
+* [Wind energy system ontology](https://github.com/iea-wind-digitalisation/wind-energy-system-ontology)
